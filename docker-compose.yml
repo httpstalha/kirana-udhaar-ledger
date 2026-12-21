@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      UDHAARBOOK_SHOP_NAME: "Meri Dukaan"
+      UDHAARBOOK_CREDIT_DAYS: "30"
+      UDHAARBOOK_CREDIT_LIMIT: "10000"
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "app.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    ports:
+      - "8501:8501"

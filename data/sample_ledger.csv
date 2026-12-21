@@ -1,0 +1,182 @@
+customer_id,customer_name,phone,credit_limit,joined_date,area,entry_id,kind,amount,date,due_date,note
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00001,debit,900.0,2025-04-25,2025-05-25,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00002,credit,900.0,2025-06-01,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00003,debit,1040.0,2025-06-21,2025-07-21,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00004,credit,1040.0,2025-09-14,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00005,debit,3360.0,2025-09-26,2025-10-26,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00006,credit,3360.0,2025-12-05,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00007,debit,2360.0,2025-12-13,2026-01-12,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00008,credit,2360.0,2026-01-29,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00009,debit,2300.0,2026-02-05,2026-03-07,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00010,credit,2300.0,2026-03-07,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00011,debit,1190.0,2026-04-07,2026-05-07,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00012,credit,1190.0,2026-05-07,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00013,debit,2310.0,2026-05-31,2026-06-30,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00014,credit,2310.0,2026-07-09,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00015,debit,1810.0,2026-07-26,2026-08-25,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00016,credit,1810.0,2026-09-01,,adaigi
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00017,debit,2470.0,2026-09-09,2026-10-09,grocery udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00019,debit,3100.0,2026-10-19,2026-11-18,current udhaar
+C001,Ahmed Raza,0359-1973060,5000.0,2025-04-19,Model Town,E00018,credit,2470.0,2026-11-15,,adaigi
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00020,debit,6320.0,2025-11-18,2025-12-18,grocery udhaar
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00021,credit,6320.0,2025-12-30,,adaigi
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00022,debit,6370.0,2026-02-04,2026-03-06,grocery udhaar
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00023,credit,6370.0,2026-03-13,,adaigi
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00024,debit,8360.0,2026-04-22,2026-05-22,grocery udhaar
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00025,credit,8360.0,2026-06-14,,adaigi
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00026,debit,9980.0,2026-07-10,2026-08-09,grocery udhaar
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00027,credit,9980.0,2026-09-18,,adaigi
+C002,Bilal Hussain,0349-2228106,20000.0,2025-11-02,Mohalla Islam Nagar,E00028,debit,2970.0,2026-11-12,2026-12-12,current udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00029,debit,6890.0,2024-12-21,2025-01-20,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00030,credit,6890.0,2025-01-20,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00031,debit,7320.0,2025-02-01,2025-03-03,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00032,credit,7320.0,2025-03-03,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00033,debit,2510.0,2025-03-26,2025-04-25,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00034,credit,2510.0,2025-04-25,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00035,debit,12900.0,2025-05-25,2025-06-24,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00036,credit,12900.0,2025-07-07,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00037,debit,6100.0,2025-08-09,2025-09-08,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00038,credit,6100.0,2025-09-08,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00039,debit,11610.0,2025-09-21,2025-10-21,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00040,credit,11610.0,2025-11-10,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00041,debit,13820.0,2025-12-11,2026-01-10,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00042,credit,13820.0,2026-02-06,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00043,debit,2790.0,2026-02-25,2026-03-27,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00044,credit,2790.0,2026-03-27,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00045,debit,9490.0,2026-04-15,2026-05-15,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00046,credit,9490.0,2026-05-15,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00047,debit,4270.0,2026-05-31,2026-06-30,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00048,credit,4270.0,2026-06-30,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00049,debit,7860.0,2026-07-31,2026-08-30,grocery udhaar
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00050,credit,7860.0,2026-09-22,,adaigi
+C003,Chacha Kareem,0346-6821782,20000.0,2024-11-21,Mohalla Islam Nagar,E00051,debit,11830.0,2026-09-28,2026-10-28,current udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00052,debit,10530.0,2024-11-25,2024-12-25,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00053,credit,10530.0,2025-01-09,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00054,debit,20690.0,2025-01-18,2025-02-17,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00055,credit,20690.0,2025-02-27,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00056,debit,12930.0,2025-03-25,2025-04-24,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00057,credit,12930.0,2025-04-24,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00058,debit,11640.0,2025-05-08,2025-06-07,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00059,credit,11640.0,2025-07-19,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00060,debit,2220.0,2025-07-25,2025-08-24,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00061,credit,2220.0,2025-08-24,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00062,debit,3800.0,2025-09-22,2025-10-22,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00063,credit,3800.0,2025-10-22,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00064,debit,12970.0,2025-11-18,2025-12-18,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00065,credit,12970.0,2025-12-28,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00066,debit,20860.0,2026-02-02,2026-03-04,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00067,credit,20860.0,2026-04-06,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00068,debit,2530.0,2026-04-30,2026-05-30,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00069,credit,2530.0,2026-05-30,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00070,debit,15760.0,2026-06-25,2026-07-25,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00071,credit,15760.0,2026-09-10,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00072,debit,11230.0,2026-09-25,2026-10-25,grocery udhaar
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00073,credit,11230.0,2026-10-25,,adaigi
+C004,Danish Ali,0366-7693754,30000.0,2024-11-22,Chowk Fawara,E00074,debit,23080.0,2026-12-13,2027-01-12,current udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00075,debit,8360.0,2025-05-24,2025-06-23,grocery udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00076,credit,8360.0,2025-06-23,,adaigi
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00077,debit,6750.0,2025-07-12,2025-08-11,grocery udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00078,credit,6750.0,2025-10-01,,adaigi
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00079,debit,8620.0,2025-10-18,2025-11-17,grocery udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00080,credit,8620.0,2026-01-06,,adaigi
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00081,debit,2740.0,2026-01-25,2026-02-24,grocery udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00082,credit,2740.0,2026-02-24,,adaigi
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00083,debit,10400.0,2026-03-02,2026-04-01,grocery udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00084,credit,10400.0,2026-05-04,,adaigi
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00085,debit,2680.0,2026-05-25,2026-06-24,grocery udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00086,credit,2680.0,2026-06-24,,adaigi
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00087,debit,5140.0,2026-07-21,2026-08-20,grocery udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00088,credit,5140.0,2026-09-14,,adaigi
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00089,debit,2580.0,2026-10-17,2026-11-16,current udhaar
+C005,Faisal Mehmood,0325-4737842,15000.0,2025-05-07,Model Town,E00090,credit,730.0,2026-10-22,,partial adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00091,debit,5770.0,2024-08-11,2024-09-10,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00092,credit,5770.0,2024-10-08,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00093,debit,3290.0,2024-11-11,2024-12-11,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00094,credit,3290.0,2025-01-29,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00095,debit,1850.0,2025-02-13,2025-03-15,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00096,credit,1850.0,2025-03-15,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00097,debit,4460.0,2025-03-29,2025-04-28,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00098,credit,4460.0,2025-06-11,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00099,debit,4590.0,2025-06-25,2025-07-25,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00100,credit,4590.0,2025-08-27,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00101,debit,1770.0,2025-09-23,2025-10-23,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00102,credit,1770.0,2025-10-27,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00103,debit,5760.0,2025-11-01,2025-12-01,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00104,credit,5760.0,2025-12-10,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00105,debit,5450.0,2026-01-17,2026-02-16,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00106,credit,5450.0,2026-02-16,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00107,debit,5920.0,2026-03-05,2026-04-04,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00108,credit,5920.0,2026-04-04,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00109,debit,2120.0,2026-04-25,2026-05-25,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00110,credit,2120.0,2026-07-15,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00111,debit,2410.0,2026-08-09,2026-09-08,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00112,credit,2410.0,2026-09-19,,adaigi
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00113,debit,6440.0,2026-09-27,2026-10-27,grocery udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00115,debit,9150.0,2026-10-11,2026-11-10,current udhaar
+C006,Ghulam Abbas,0372-8280054,10000.0,2024-08-09,Bazaar Road,E00114,credit,6440.0,2026-10-27,,adaigi
+C007,Haji Ramzan,0302-3891498,30000.0,2026-04-15,Gali No 4,E00116,debit,13310.0,2026-04-30,2026-05-30,grocery udhaar
+C007,Haji Ramzan,0302-3891498,30000.0,2026-04-15,Gali No 4,E00117,credit,13310.0,2026-05-30,,adaigi
+C007,Haji Ramzan,0302-3891498,30000.0,2026-04-15,Gali No 4,E00118,debit,7380.0,2026-06-07,2026-07-07,grocery udhaar
+C007,Haji Ramzan,0302-3891498,30000.0,2026-04-15,Gali No 4,E00119,credit,7380.0,2026-07-07,,adaigi
+C007,Haji Ramzan,0302-3891498,30000.0,2026-04-15,Gali No 4,E00120,debit,10550.0,2026-08-16,2026-09-15,grocery udhaar
+C007,Haji Ramzan,0302-3891498,30000.0,2026-04-15,Gali No 4,E00121,credit,10550.0,2026-09-15,,adaigi
+C007,Haji Ramzan,0302-3891498,30000.0,2026-04-15,Gali No 4,E00122,debit,7120.0,2026-12-11,2027-01-10,current udhaar
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00123,debit,3490.0,2025-08-14,2025-09-13,grocery udhaar
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00124,credit,3490.0,2025-11-06,,adaigi
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00125,debit,5730.0,2025-12-11,2026-01-10,grocery udhaar
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00126,credit,5730.0,2026-01-10,,adaigi
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00127,debit,9300.0,2026-02-17,2026-03-19,grocery udhaar
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00128,credit,9300.0,2026-04-07,,adaigi
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00129,debit,9460.0,2026-05-17,2026-06-16,grocery udhaar
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00130,credit,9460.0,2026-06-16,,adaigi
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00131,debit,2130.0,2026-07-19,2026-08-18,grocery udhaar
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00132,credit,2130.0,2026-08-18,,adaigi
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00133,debit,3870.0,2026-09-20,2026-10-20,grocery udhaar
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00134,credit,3870.0,2026-11-19,,adaigi
+C008,Imran Sheikh,0398-9592643,15000.0,2025-07-23,Gali No 4,E00135,debit,5690.0,2026-12-01,2026-12-31,current udhaar
+C009,Javed Iqbal,0331-7681641,20000.0,2026-06-01,Chowk Fawara,E00136,debit,13870.0,2026-06-06,2026-07-06,grocery udhaar
+C009,Javed Iqbal,0331-7681641,20000.0,2026-06-01,Chowk Fawara,E00137,credit,13870.0,2026-07-19,,adaigi
+C009,Javed Iqbal,0331-7681641,20000.0,2026-06-01,Chowk Fawara,E00138,debit,13920.0,2026-08-20,2026-09-19,grocery udhaar
+C009,Javed Iqbal,0331-7681641,20000.0,2026-06-01,Chowk Fawara,E00139,credit,13920.0,2026-10-18,,adaigi
+C009,Javed Iqbal,0331-7681641,20000.0,2026-06-01,Chowk Fawara,E00140,debit,2940.0,2026-10-31,2026-11-30,current udhaar
+C009,Javed Iqbal,0331-7681641,20000.0,2026-06-01,Chowk Fawara,E00141,credit,1240.0,2026-12-03,,partial adaigi
+C010,Khalid Mehmood,0331-2410314,5000.0,2026-08-15,Bazaar Road,E00142,debit,910.0,2026-08-23,2026-09-22,grocery udhaar
+C010,Khalid Mehmood,0331-2410314,5000.0,2026-08-15,Bazaar Road,E00144,debit,4820.0,2026-09-21,2026-10-21,current udhaar
+C010,Khalid Mehmood,0331-2410314,5000.0,2026-08-15,Bazaar Road,E00143,credit,910.0,2026-10-12,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00145,debit,2440.0,2025-08-12,2025-09-11,grocery udhaar
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00146,credit,2440.0,2025-09-11,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00147,debit,3130.0,2025-10-02,2025-11-01,grocery udhaar
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00148,credit,3130.0,2025-11-01,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00149,debit,3480.0,2025-11-27,2025-12-27,grocery udhaar
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00150,credit,3480.0,2025-12-27,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00151,debit,2480.0,2026-01-18,2026-02-17,grocery udhaar
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00152,credit,2480.0,2026-02-17,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00153,debit,3330.0,2026-03-09,2026-04-08,grocery udhaar
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00154,credit,3330.0,2026-04-27,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00155,debit,1290.0,2026-05-05,2026-06-04,grocery udhaar
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00156,credit,1290.0,2026-07-17,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00157,debit,2230.0,2026-08-10,2026-09-09,grocery udhaar
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00158,credit,2230.0,2026-09-09,,adaigi
+C011,Liaquat Ali,0340-2485889,5000.0,2025-08-10,Bazaar Road,E00159,debit,1800.0,2026-11-02,2026-12-02,current udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00160,debit,9880.0,2024-12-23,2025-01-22,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00161,credit,9880.0,2025-02-15,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00162,debit,11790.0,2025-03-04,2025-04-03,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00163,credit,11790.0,2025-05-16,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00164,debit,6140.0,2025-05-29,2025-06-28,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00165,credit,6140.0,2025-07-04,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00166,debit,990.0,2025-07-17,2025-08-16,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00167,credit,990.0,2025-09-04,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00168,debit,2950.0,2025-10-06,2025-11-05,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00169,credit,2950.0,2025-11-05,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00170,debit,12290.0,2025-12-04,2026-01-03,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00171,credit,12290.0,2026-01-24,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00172,debit,9940.0,2026-02-13,2026-03-15,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00173,credit,9940.0,2026-03-15,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00174,debit,2880.0,2026-03-31,2026-04-30,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00175,credit,2880.0,2026-05-19,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00176,debit,13500.0,2026-06-16,2026-07-16,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00177,credit,13500.0,2026-08-23,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00178,debit,4030.0,2026-09-17,2026-10-17,grocery udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00180,debit,1020.0,2026-10-29,2026-11-28,current udhaar
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00179,credit,4030.0,2026-11-08,,adaigi
+C012,Muneer Ahmed,0378-7594889,20000.0,2024-12-14,Model Town,E00181,credit,320.0,2026-11-15,,partial adaigi
